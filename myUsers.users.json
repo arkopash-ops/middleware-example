@@ -1,0 +1,210 @@
+[{
+  "_id": {
+    "$oid": "6994374880aa694a2776c853"
+  },
+  "name": "Pranav",
+  "role": {
+    "$oid": "69941c144f9020565a9eecbb"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6994375980aa694a2776c856"
+  },
+  "name": "Mohit",
+  "role": {
+    "$oid": "69941c144f9020565a9eecbc"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6994376380aa694a2776c859"
+  },
+  "name": "Vaishnavi",
+  "role": {
+    "$oid": "69941c144f9020565a9eecbc"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6994376880aa694a2776c85c"
+  },
+  "name": "Ayush",
+  "role": {
+    "$oid": "69941c144f9020565a9eecbc"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6994377380aa694a2776c85f"
+  },
+  "name": "Isha",
+  "role": {
+    "$oid": "69941c144f9020565a9eecbd"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6994377980aa694a2776c862"
+  },
+  "name": "Nidhi",
+  "role": {
+    "$oid": "69941c144f9020565a9eecbd"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699437b980aa694a2776c86a"
+  },
+  "name": "Dhruv",
+  "role": {
+    "$oid": "69941c144f9020565a9eecbb"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699437c6aedae2c3c004d710"
+  },
+  "name": "Aryan",
+  "role": {
+    "$oid": "69941c144f9020565a9eecba"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699437e5aedae2c3c004d718"
+  },
+  "name": "Parth",
+  "role": {
+    "$oid": "69941c144f9020565a9eecbc"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6994385baedae2c3c004d728"
+  },
+  "name": "Moulik",
+  "role": {
+    "$oid": "69941c144f9020565a9eecbe"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69943863aedae2c3c004d72b"
+  },
+  "name": "Nishtha",
+  "role": {
+    "$oid": "69941c144f9020565a9eecbe"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6994386daedae2c3c004d730"
+  },
+  "name": "Prachika",
+  "role": {
+    "$oid": "69941c144f9020565a9eecbe"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69943871aedae2c3c004d733"
+  },
+  "name": "Vrunda",
+  "role": {
+    "$oid": "69941c144f9020565a9eecbe"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6994389caedae2c3c004d738"
+  },
+  "name": "Krisha",
+  "role": {
+    "$oid": "69941c144f9020565a9eecbe"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "699438a9aedae2c3c004d73b"
+  },
+  "name": "Vrushal",
+  "role": {
+    "$oid": "69941c144f9020565a9eecbe"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69943980aedae2c3c004d74b"
+  },
+  "name": "Krushal",
+  "role": {
+    "$oid": "69941c144f9020565a9eecbe"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69943990aedae2c3c004d74e"
+  },
+  "name": "Rudhra",
+  "role": {
+    "$oid": "69941c144f9020565a9eecbe"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69943a73aedae2c3c004d758"
+  },
+  "name": "Neel",
+  "role": {
+    "$oid": "69941c144f9020565a9eecbb"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69943b00aedae2c3c004d772"
+  },
+  "name": "Mahek",
+  "role": {
+    "$oid": "69941c144f9020565a9eecbc"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69943b19aedae2c3c004d778"
+  },
+  "name": "Zeel",
+  "role": {
+    "$oid": "69941c144f9020565a9eecbb"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6994659296476e4f5667910f"
+  },
+  "name": "Zeel",
+  "role": {
+    "$oid": "69941c144f9020565a9eecbb"
+  },
+  "__v": 0
+}]

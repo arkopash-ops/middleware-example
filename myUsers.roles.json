@@ -1,0 +1,35 @@
+[{
+  "_id": {
+    "$oid": "69941c144f9020565a9eecba"
+  },
+  "name": "DIRECTOR",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69941c144f9020565a9eecbb"
+  },
+  "name": "SCIENTIST",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69941c144f9020565a9eecbc"
+  },
+  "name": "ENGINEER",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69941c144f9020565a9eecbd"
+  },
+  "name": "COMMUNICATION",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69941c144f9020565a9eecbe"
+  },
+  "name": "PUBLIC",
+  "__v": 0
+}]
